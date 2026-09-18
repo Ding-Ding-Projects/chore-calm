@@ -62,7 +62,7 @@ The live response returned HTTP 200 from `main` after Pages deployment run `3488
 ## Built page evidence
 
 This repository includes inspected evidence from the isolated Lowlevel headless route, bound to
-live revision `60c3606363d37e099362a1111fc5894422943899`. The captures show the real deployed page,
+live revision `15d1ce1d0ae494c8280cf0dc2910c126a1d63aa0`. The captures show the real deployed page,
 not a mock or design preview. The same revision carries the public `robots.txt` policy, page-level
 search suppression metadata, and registered local Material Design 3 navigation, CTA, and form
 primitives.
@@ -83,4 +83,5 @@ primitives.
 The integrated `main` candidate contains the public page, local mascot assets, product-specific
 social preview, design handoff, build provenance, documentation, and Pages workflow. Local build,
 strict source validation, remote Pages deployment, live HTML, provenance, preview-image fetch, and
-listed built-page evidence are verified. Complete universal-surface evidence remains open.
+listed built-page evidence are verified. The primary checkout is clean, `main` matches `origin/main`
+at `15d1ce1d0ae494c8280cf0dc2910c126a1d63aa0`, and complete universal-surface evidence remains open.

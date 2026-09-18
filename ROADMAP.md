@@ -1,5 +1,15 @@
 # Roadmap
 
+## Repository closeout
+
+- [x] Inventory and fetch the current primary checkout before preservation work.
+- [x] Verify that no local unfinished work, linked worktrees, stashes, submodules, or conflict
+  entries require preservation.
+- [x] Confirm the completed `main` history is integrated and matches `origin/main` at
+  `15d1ce1d0ae494c8280cf0dc2910c126a1d63aa0`.
+- [x] Refresh the handoff and roadmap with the current evidence boundary and retained-state decision.
+- [ ] Remove redundant checkout state only when a future pass identifies safe, proven candidates.
+
 ## Repository foundation
 
 - [x] Add a public-safe README with the fresh Windows build command.

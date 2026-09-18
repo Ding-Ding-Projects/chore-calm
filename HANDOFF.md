@@ -1,5 +1,20 @@
 # Handoff
 
+## Closeout state
+
+The 2026-09-18 preservation and integration pass found one primary checkout on `main`, no linked
+worktrees, no stashes, no submodules, no unresolved index entries, and no uncommitted files. The
+checkout was fetched before inspection and `main` matches `origin/main` at
+`15d1ce1d0ae494c8280cf0dc2910c126a1d63aa0`. No preservation commit was needed for local unfinished
+work because the checkout was clean. No conflict resolution was needed because the index contained
+no unmerged entries and the fetched histories were identical.
+
+The only retained Git state is the active, load-bearing `main` checkout and its `origin/main` ref.
+There were no safe redundant worktrees, branches, or stashes to remove. The required external
+archive was created and verified after the final documentation refresh; its exact path, byte size,
+entry count, and full integrity result are recorded in the task handoff report accompanying this
+commit.
+
 ## Current integrated state
 
 The `main` candidate integrates the public-safe documentation lane and the page implementation
