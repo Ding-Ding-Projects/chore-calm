@@ -85,3 +85,9 @@ social preview, design handoff, build provenance, documentation, and Pages workf
 strict source validation, remote Pages deployment, live HTML, provenance, preview-image fetch, and
 listed built-page evidence are verified. The primary checkout is clean, `main` matches `origin/main`
 at `15d1ce1d0ae494c8280cf0dc2910c126a1d63aa0`, and complete universal-surface evidence remains open.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
